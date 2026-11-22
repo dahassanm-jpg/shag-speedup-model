@@ -134,7 +134,7 @@ If you use this code or dataset, please cite the paper above and this archive:
 
 ```
 @misc{hassan2026shag_code,
-  author = {Hassan, Dalya Awad Mohammad and Abu Zanouna, Khalil Ibrahim},
+  author = {Hassan, Dalya Awad Mohammad and Abu Zanouneh, Khalil Ibrahim},
   title  = {S-HAG: Scaled Heterogeneous Amdahl--Gustafson Model -- Code and Data},
   year   = {2026},
   doi    = {10.5281/zenodo.24346617},
