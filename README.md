@@ -2,7 +2,7 @@
 
 Reproducibility package for the paper
 
-> D. A. M. Hassan and K. I. Abu Zanouneh, "Evaluating the Limits of Amdahl's Law in Heterogeneous Massively Parallel Architectures: A Gustafson-Inspired Reformulation," Computer Engineering Department, Faculty of Engineering, Islamic University of Gaza, 2026.
+> D. A. Mohammad Hassan and K. I. Abu Zanouneh, "Evaluating the Limits of Amdahl's Law in Heterogeneous Massively Parallel Architectures: A Gustafson-Inspired Reformulation," Computer Engineering Department, Faculty of Engineering, Islamic University of Gaza, 2026.
 
 The core of the repository is one executable notebook, `SHAG_complete.ipynb`. It holds the S-HAG reference implementation, the consolidated scaling dataset, the full analysis behind Section VI of the paper, and the cluster measurement kit. Running it from top to bottom regenerates every table value and figure reported in the paper.
 
@@ -134,7 +134,7 @@ If you use this code or dataset, please cite the paper above and this archive:
 
 ```
 @misc{hassan2026shag_code,
-  author = {Hassan, Dalya Awad Mohammad and Abu Zanouneh, Khalil Ibrahim},
+  author = {Mohammad Hassan, Dalya Awad and Abu Zanouneh, Khalil Ibrahim},
   title  = {S-HAG: Scaled Heterogeneous Amdahl--Gustafson Model -- Code and Data},
   year   = {2026},
   doi    = {10.5281/zenodo.24346617},
