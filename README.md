@@ -59,16 +59,16 @@ Python 3.9 or later is enough. The notebook prints the versions of Python, NumPy
 | Section | What it does | Paper section |
 |---|---|---|
 | 1. Setup | Imports and the working-folder layout | — |
-| 2. Reference implementation | Writes `model/shag.py`: G(P), D(P), the capacity terms H and Ψ, the communication term τ(P), the variability term m(P) (Blom approximation), S̄(P), E_H, the closed-form optimum P\* (18), the scaled limit (19), and the calibration routines | IV |
-| 3. Model checks | Reduces S-HAG to Amdahl, Gustafson, Sun–Ni, Hill–Marty, and USL; runs a synthetic calibrate-small / predict-large test; draws Fig. 1 and the parametric results | IV-C, IV-D |
-| 4. Data | Downloads the LAMMPS and BERT source files from fixed commits and checks each checksum; writes the transcribed GROMACS, ResNet-50, MPAS-A, and CESM tables | V-B, V-C |
-| 5. Dataset build | Builds `scaling_dataset.csv` (218 configurations, 33 series) and runs the 27 consistency checks | V-D |
-| 6. Validation E1–E4 | Held-out extrapolation (Amdahl, Gustafson, USL, S-HAG-B, S-HAG-A, S-HAG-A\*), GROMACS CPU→GPU transfer, Amdahl applied to weak scaling, and the location of the optimum | VI-A – VI-C |
-| 7. Refinement tests E5 | Shrinking halo term, FFT work growth, and topology-aware term (exploratory) | VI-C |
-| 8. Figures | Overview figures and paper Figs. 2–4 | VI |
-| 9. Summary tables | Prints the medians and counts behind Tables V–X | VI |
+| 2. Reference implementation | Writes `model/shag.py`: G(P), D(P), the capacity terms H and Ψ, the communication term τ(P), the variability term m(P) (Blom approximation), S̄(P), E_H, the closed-form optimum P\* (18), the scaled limit (19), and the calibration routines | 4 |
+| 3. Model checks | Reduces S-HAG to Amdahl, Gustafson, Sun–Ni, Hill–Marty, and USL; runs a synthetic calibrate-small / predict-large test; draws Fig. 1 and the parametric results | 4.3, 4.4 |
+| 4. Data | Downloads the LAMMPS and BERT source files from fixed commits and checks each checksum; writes the transcribed GROMACS, ResNet-50, MPAS-A, and CESM tables | 5.2, 5.3 |
+| 5. Dataset build | Builds `scaling_dataset.csv` (218 configurations, 33 series) and runs the 27 consistency checks | 5.4 |
+| 6. Validation E1–E4 | Held-out extrapolation (Amdahl, Gustafson, USL, S-HAG-B, S-HAG-A, S-HAG-A\*), GROMACS CPU→GPU transfer, Amdahl applied to weak scaling, and the location of the optimum | 6.1 – 6.3 |
+| 7. Refinement tests E5 | Shrinking halo term, FFT work growth, and topology-aware term (exploratory) | 6.3 |
+| 8. Figures | Overview figures and paper Figs. 2–4 | 6 |
+| 9. Summary tables | Prints the medians and counts behind Tables V–X | 6 |
 | 10. Download | Packs `results/` and `figures/` into `SHAG_outputs.zip` | — |
-| Appendix A | Cluster measurement kit for new runs (writes files only; it does not run here) | V-D |
+| Appendix A | Cluster measurement kit for new runs (writes files only; it does not run here) | 5.4 |
 
 ---
 
