@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or dataset, please cite it as below."
 title: "S-HAG: Scaled Heterogeneous Amdahl-Gustafson Model - Code and Data"
 authors:
-  - family-names: Hassan
-    given-names: Dalya Awad Mohammad
+  - family-names: Mohammad Hassan
+    given-names: Dalya Awad
     affiliation: "Islamic University of Gaza"
   - family-names: Abu Zanouneh
     given-names: Khalil Ibrahim
